@@ -1,3 +1,5 @@
+With _____, users can search for recipes based on the ingredients they have available. 
+
 1. Hosting on Heroku
 2. Create new account, login, demo login
     * New users can create an account
