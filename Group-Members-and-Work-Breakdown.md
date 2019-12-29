@@ -1,25 +1,25 @@
-Day 1:
-Backend:
+## Day 1:
+### Backend:
 * Work on extracting recipes from the webscraper
-Frontend:
+### Frontend:
 * Web Designing (layout of site), components for recipes
-Day 2:
-Backend:
+## Day 2:
+### Backend:
 * Work on search functionality
-Frontend:
+### Frontend:
 * Work on the recipes
-Day 3:
-Backend:
+## Day 3:
+### Backend:
 * User login, user logout, demo user
-Frontend:
+### Frontend:
 * Work on the frontend form for search, css transitions, loader
-Day 4:
-Backend:
+## Day 4:
+### Backend:
 * CRUD functionality for recipes
-Frontend:
+### Frontend:
 * Signup, Signin pages for user
-Day 5:
-Backend:
+## Day 5:
+### Backend:
 * Like/Saving for recipes
-Frontend:
+### Frontend:
 * Storing recipes for users in the redux store, css for recipes, like/saved pages for recipes
