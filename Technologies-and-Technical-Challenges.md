@@ -1,14 +1,15 @@
-
-______ is built using the following technologies:
+The frontend technologies used in Fridge are:
 * HTML
 * CSS
 * SASS
 * JavaScript
+* React
+* Redux
+
+The backend technologies used in Fridge are:
 * MongoDB
 * Express
 * Axios
-* React
-* Redux
 
 
 Technical Challenges:
