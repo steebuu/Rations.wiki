@@ -13,5 +13,5 @@
     * Users can create new recipes
     * Users can edit their own recipes
 6. Likes
-* Users can like recipes they have tried
+    * Users can like recipes they have tried
 
