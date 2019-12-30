@@ -1,4 +1,4 @@
-Welcome to the MERN-Project wiki!
+Welcome to Rations wiki!
 
 
 * [Background and Overview](https://github.com/steebuu/MERN-Project/wiki/Background-and-Overview)
