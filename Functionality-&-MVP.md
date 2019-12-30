@@ -1,4 +1,4 @@
-With _____, users can search for recipes based on the ingredients they have available. 
+With Rations, users can search for recipes based on the ingredients they have available. 
 
 1. Hosting on Heroku
 2. Web scraping
