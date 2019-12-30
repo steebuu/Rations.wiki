@@ -1,4 +1,4 @@
-The frontend technologies used in Fridge are:
+The frontend technologies used in Rations are:
 * HTML
 * CSS
 * SASS
@@ -6,7 +6,7 @@ The frontend technologies used in Fridge are:
 * React
 * Redux
 
-The backend technologies used in Fridge are:
+The backend technologies used in Rations are:
 * MongoDB
 * Express
 * Axios
