@@ -1,3 +1,13 @@
+## Roles
+
+**Backend Lead** : Ryan Monahan
+
+**Frontend Lead** : Shree Patel
+
+**Flex/Lead Assistant** : Valerie Whitehouse
+
+**Team Lead** : Steve Liu
+
 ## Day 1:
 ### Backend:
 * Work on extracting recipes from the webscraper
